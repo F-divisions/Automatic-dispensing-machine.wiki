@@ -3,6 +3,7 @@
 ### Details of member
 
 |NAME|ADDRESS|HOBBIES|IMAGE|
+|---|---|---|---|
 |Tanushree Ramachandra Kumta|Tq Kumta, Dis Uttarakannada|Reading|
 |Basavaraj Siddappa Magadum| Tq Mudhol, Dis Bagalkot|Playing Cricket, Travelling|
 |Prajwal Lagamappa Moshi|At post Kochari, Tq Hukkeri, Dis Belagavi|Playing Kabaddi, Travelling|
